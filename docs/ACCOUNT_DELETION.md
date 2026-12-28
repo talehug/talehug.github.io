@@ -10,12 +10,13 @@ You can delete your TaleHUG account, or only some of your data, yourself, inside
 
 ## Delete only some data (in the app)
 
-- **A family voice and the stories read in it:** Grown-up area → **Family voices** → tap the voice → **Delete this voice**. Nothing else is removed.
+- **A family voice:** Grown-up area → **Family voices** → tap the voice → **Delete this voice**. The recording, the voice copy at our voice provider and the photo are deleted. Stories already made in that voice are kept until you delete them under **Saved family stories**.
+- **A story made in Create my story:** open it and tap **Delete this story**, if it has not been read aloud yet. Once it has a voice you can hide it in the app; to have it deleted, email **talehug.stories@gmail.com**.
 - **Downloaded stories:** Grown-up area → **Downloads** → **Delete**. They are only on your phone.
 
 ## What is deleted
 
-Deleting your account removes **everything straight away**: your family and account record, subscription link, favourites and settings, every family voice and its recordings, the voice models held by our voice provider, voice photos, and all converted stories. **It cannot be undone and nothing can be recovered**, so you would need to sign up again and start afresh.
+Deleting your account removes **everything straight away**: your family and account record, subscription link, favourites and settings, every family voice and its recordings, the voice models held by our voice provider, voice photos, all converted stories, stories made in Create my story, and usage records. **It cannot be undone and nothing can be recovered**, so you would need to sign up again and start afresh.
 
 ## What is kept
 

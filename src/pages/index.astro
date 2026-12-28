@@ -76,10 +76,10 @@ const faqLd = {
         <p class="lead">The warmth of a familiar voice, in every tale.</p>
         <ol>
           <li><span>Record a short passage in the app, or upload a voice note, such as one from a grandparent far away.</span></li>
-          <li><span>Consent is spoken at the start of the recording and confirmed by the parent.</span></li>
-          <li><span>Choose <strong>Make stories in your voice</strong>. The story is read in that voice, saved, and played like any other narrator, even offline.</span></li>
+          <li><span>Confirm that the voice is your own, or that the person has said yes.</span></li>
+          <li><span>Choose <strong>Make stories in your voice</strong>. The story is read in that voice, saved, and played like any other narrator.</span></li>
         </ol>
-        <p class="note">Up to 2 family voices per account, in English, Hindi, Tamil or Malayalam. Deleting a voice deletes everything made from it. Family voice is part of the “My Family Voice” plan, coming soon.</p>
+        <p class="note">Free Hugs includes 1 family voice and 1 story in it. Family Hugs includes 2 voices and 7 stories a month. In English, Hindi, Tamil or Malayalam. You can delete a voice at any time; stories already made in it stay until you delete them.</p>
       </div>
       <div class="reveal">
         <Image class="promo" src={grandma} alt="A grandmother reading a glowing storybook to two laughing children, with the taleHUG app playing on a phone beside them" width={640} />
@@ -123,8 +123,19 @@ const faqLd = {
             {site.plansConfirmed || p.price === 'Free'
               ? <div class="price">{p.price}</div>
               : <div class="price">Pricing at launch</div>}
-            {p.note && (site.plansConfirmed || p.note === 'Coming soon') && <div class="note">{p.note}</div>}
+            {site.plansConfirmed && p.note && <div class="note">{p.note}</div>}
             <ul>{p.items.map((i) => <li>{i}</li>)}</ul>
+            {site.plansConfirmed && p.prices && (
+              <>
+                <table class="prices">
+                  <thead><tr><th scope="col">Currency</th><th scope="col">Monthly</th><th scope="col">Yearly</th></tr></thead>
+                  <tbody>
+                    {p.prices.map((c) => <tr><th scope="row">{c.currency}</th><td>{c.monthly}</td><td>{c.yearly}</td></tr>)}
+                  </tbody>
+                </table>
+                <p class="note">The store shows the final price in your currency before you buy.</p>
+              </>
+            )}
           </div>
         ))}
       </div>
