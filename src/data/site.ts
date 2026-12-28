@@ -13,7 +13,7 @@ export const site = {
   privacyUrl: '/privacy/',
   termsUrl: '/terms/',
   // Flip to true once plan names and prices are confirmed by the owner.
-  plansConfirmed: false,
+  plansConfirmed: true,
 };
 
 export const steps = [
@@ -55,7 +55,16 @@ export const plans = [
   },
   {
     name: 'Family Hugs',
-    price: '', // [TBC: price] Fill in before setting plansConfirmed to true.
+    price: 'AED 24.99 / month',
+    note: 'or AED 249.99 a year',
+    // Store products family_hugs_monthly and family_hugs_yearly. Keep in step with the stores.
+    prices: [
+      { currency: 'AED', monthly: '24.99', yearly: '249.99' },
+      { currency: 'USD', monthly: '6.99', yearly: '69.99' },
+      { currency: 'EUR', monthly: '6.99', yearly: '69.99' },
+      { currency: 'GBP', monthly: '5.99', yearly: '59.99' },
+      { currency: 'INR', monthly: '499', yearly: '4,999' },
+    ],
     items: [
       'Every library story',
       '10 AI stories a month, written and narrated',

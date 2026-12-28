@@ -55,7 +55,7 @@ Children's Code**, and the **GDPR** rules on children's data.
 | 1 | **Email address** | When you sign in with an emailed link or code | Create and sign in to your account; send the sign-in email | Contract (providing the service) |
 | 2 | **Google account identifier and email** | If you choose "Continue with Google" | Sign in. We receive an ID token with your Google user ID and email. We do not receive your Google password or contacts | Contract |
 | 3 | **Family record and account ID** (random IDs) | On sign-up | Link your account to your subscription, favourites, voices and settings | Contract |
-| 4 | **Subscription status** (plan, active/trial/expired, expiry date, store) | When subscriptions are on | Unlock paid stories and features | Contract |
+| 4 | **Subscription status** (plan, active/expired, expiry date, store) | When subscriptions are on | Unlock paid stories and features | Contract |
 | 5 | **Purchase identifier** (your random account ID shared with RevenueCat) | When you open plans or buy | Let RevenueCat tell us which account has paid and restore purchases. It is not your email and not about a child | Contract; legitimate interests (preventing fraud) |
 | 6 | **Favourites** (list of story names you heart) | Family Hugs plan | Show favourites first on every device | Contract |
 | 7 | **Narrator names and pictures you choose** | If you rename or add a picture | Personalise narrators for your family | Contract / consent for any photo |

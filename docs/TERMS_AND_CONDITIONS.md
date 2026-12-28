@@ -44,25 +44,20 @@ before you buy. Free plans may be limited in stories and narrators. We may add, 
 features, including free content. We aim to keep paid content available for as long as you subscribe, but we do not
 promise that any particular story or narrator will always remain.
 
-## 5. Subscriptions, free trials and billing
+## 5. Subscriptions and billing
 
 1. **Payment** is made through the Apple App Store or Google Play under their terms. **We never see your card details.**
-2. **Price and period** (monthly or yearly), any **free trial**, and the renewal date are shown before you buy, in your
+2. **Price and period** (monthly or yearly) and the renewal date are shown before you buy, in your
    currency. Prices may change; we will give notice and the store will ask you to approve any increase where required.
-3. **Free trial:** New subscribers may be offered a **7-day free trial** of Family Hugs, monthly or yearly. The store
-   decides who qualifies and shows the offer before you confirm. Family voices and
-   conversions may be limited during a trial; the app shows the limit, and the full allowance starts when the plan starts. If you do not cancel at least
-   24 hours before the trial ends, the plan starts and you are charged. A trial can be used once per account/store
-   account. Any unused part of a trial is forfeited when you buy a plan.
-4. **Auto-renewal:** subscriptions renew automatically at the end of each period at the then-current price unless you
+3. **Auto-renewal:** subscriptions renew automatically at the end of each period at the then-current price unless you
    cancel **at least 24 hours before** the period ends. Your store account is charged within 24 hours before renewal.
-5. **Cancel** any time in your store account (Google Play: Payments & subscriptions → Subscriptions; Apple: Settings →
+4. **Cancel** any time in your store account (Google Play: Payments & subscriptions → Subscriptions; Apple: Settings →
    your name → Subscriptions). Cancelling stops the next renewal; you keep access until the paid period ends.
-6. **Refunds** are handled by Apple or Google under their policies, and by law where it applies. Contact the store first.
+5. **Refunds** are handled by Apple or Google under their policies, and by law where it applies. Contact the store first.
    We may help but cannot refund store payments ourselves. **Your statutory consumer rights are not affected.**
-7. **Deleting your TaleHUG account does not cancel your subscription.** Cancel it in your store account too.
-8. **Restore purchases** from the plans screen or Settings after reinstalling or changing phones.
-9. If a subscription lapses, paid features and stories lock again. Your family voices and the stories made in them are **not
+6. **Deleting your TaleHUG account does not cancel your subscription.** Cancel it in your store account too.
+7. **Restore purchases** from the plans screen or Settings after reinstalling or changing phones.
+8. If a subscription lapses, paid features and stories lock again. Your family voices and the stories made in them are **not
    deleted**, but apart from what Free Hugs includes, playing them, new conversions and new downloads require an active
    Family Hugs plan.
 
