@@ -27,50 +27,54 @@ export const features = [
   { title: 'Sleep timer', text: '10, 20 or 30 minutes, with a gentle fade-out at the end.' },
   { title: 'Lights-out mode', text: 'The screen goes dark after two minutes and only the story plays.' },
   { title: 'Soft background music', text: 'Under the voice, on or off, with three volume levels.' },
-  { title: 'Works offline', text: 'Download stories and listen anywhere, with no internet.' },
+  { title: 'Works offline', text: 'With Family Hugs, download stories and listen anywhere, with no internet.' },
   { title: 'Screen locked? Still plays', text: 'Lock-screen controls keep the story going.' },
-  { title: 'More than one language', text: 'English first. Hindi, Tamil and Malayalam supported, Arabic planned.' },
+  { title: 'More than one language', text: 'Stories in English, Hindi, Malayalam, Tamil and Telugu. Arabic planned.' },
   { title: 'Made for little hands', text: 'Covers, faces and big buttons that little fingers can find.' },
 ];
 
 export const safety = [
   { title: 'No ads, no tracking', text: 'No third-party advertising or analytics. Crash reports carry no personal data.' },
   { title: 'A parent gate', text: 'Settings, downloads, subscription and every outside link sit behind a gate a child cannot pass.' },
-  { title: 'No child data', text: 'The account belongs to the adult. Nothing about the child is asked for.' },
-  { title: 'Consent and deletion', text: 'Family voices need recorded consent and can be deleted completely, along with everything made from them.' },
+  { title: 'No child profiles', text: 'The account belongs to the adult. We never ask for your child’s name. If you name the hero of an AI story, a made-up name works just as well.' },
+  { title: 'Consent and deletion', text: 'A family voice is made only after the grown-up confirms consent. You can delete the voice, and the stories made with it, at any time.' },
   { title: 'You are in control', text: 'Choose language, hide stories, set the timer default, and delete your account from inside the app.' },
   { title: 'Built for kids’ stores', text: 'Designed for the Apple Kids Category and Google Play Families, with COPPA, GDPR and UAE PDPL in mind.' },
 ];
 
 export const plans = [
   {
-    name: 'Little Explorer',
+    name: 'Free Hugs',
     price: 'Free',
-    items: ['A starter set of free stories', '2 narrators'],
+    items: [
+      'Library stories marked free',
+      '1 AI story a month, written and narrated',
+      '1 family voice in total',
+      '1 story in your family voice in total',
+    ],
   },
   {
-    name: 'Story Lover',
-    price: 'AED 14.99 / month',
-    note: 'AED 149.99 a year, with a 7-day free trial on the yearly plan',
-    items: ['The full story library', 'All standard narrators', 'Favourites'],
+    name: 'Family Hugs',
+    price: '', // [TBC: price] Fill in before setting plansConfirmed to true.
+    items: [
+      'Every library story',
+      '10 AI stories a month, written and narrated',
+      '2 family voices',
+      '7 stories a month in your family voices',
+      'Downloads, favourites and archive',
+    ],
     featured: true,
-  },
-  {
-    name: 'My Family Voice',
-    price: 'AED 29.99 / month',
-    note: 'Coming soon',
-    items: ['Everything in Story Lover', 'Your own family voices', 'A monthly number of own-voice stories'],
   },
 ];
 
 export const faqs = [
   { q: 'What ages is TaleHUG for?', a: 'Children aged 2 to 9. Parents and grandparents manage the account.' },
-  { q: 'Which languages are available?', a: 'English first. Hindi, Tamil and Malayalam stories are supported, with Arabic planned. The grown-up chooses the reading language.' },
-  { q: 'Can we use it offline?', a: 'Yes. Download stories on Wi-Fi and listen anywhere. You can set downloads to Wi-Fi only.' },
-  { q: 'How does the family voice work?', a: 'Record a short passage in the app, or upload a voice note such as one from a grandparent far away. The person’s consent is spoken at the start and confirmed by the parent. Then choose “Make stories in your voice” and the story is read in that voice, saved, and available offline.' },
-  { q: 'How many family voices can I add?', a: 'Up to 2 per account, in English, Hindi, Tamil or Malayalam, with a monthly limit on own-voice stories.' },
+  { q: 'Which languages are available?', a: 'English, Hindi, Malayalam, Tamil and Telugu, with Arabic planned. The grown-up chooses the reading language.' },
+  { q: 'Can we use it offline?', a: 'Yes, with Family Hugs. Download stories on Wi-Fi and listen anywhere. You can set downloads to Wi-Fi only.' },
+  { q: 'How does the family voice work?', a: 'Record a short passage in the app, or upload a voice note such as one from a grandparent far away. Before the voice is made, you confirm that it is your own or that the person has said yes. Then choose “Make stories in your voice” and the story is read in that voice and saved.' },
+  { q: 'How many family voices can I add?', a: 'Free Hugs includes 1 family voice and 1 story in that voice, in total. Family Hugs includes 2 family voices and 7 stories a month in them. Voices can be in English, Hindi, Tamil or Malayalam.' },
   { q: 'How do I sign in?', a: 'By email link or Google. There is no password to remember.' },
-  { q: 'How do I delete my account?', a: 'From inside the app, in the grown-up area. Deleting a voice deletes everything made from it.' },
+  { q: 'How do I delete my account?', a: 'From inside the app, in the grown-up area. Your voices, recordings and stories go with it. You can also delete just one voice; stories already made in it stay until you delete them.' },
   { q: 'Which devices?', a: 'Android and iOS phones and tablets. There is no web app.' },
 ];
 

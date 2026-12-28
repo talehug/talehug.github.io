@@ -27,9 +27,19 @@ do not use the Service.
 
 ## 4. The Service and plans
 
-TaleHUG provides narrated bedtime stories with illustrations, read-along text, a sleep timer, offline downloads, and (on
-the plan that includes it) **Family Voice**. Where we have switched it on, it also offers **Create my story** (section 8).
-The plans are **FreeHugs** (free), **StoryHugs** and **FamilyHugs**. What each plan includes is shown on the plans screen
+TaleHUG provides narrated bedtime stories with illustrations, read-along text, a sleep timer, offline downloads (on
+Family Hugs) and **Family Voice** (section 7). Where we have switched it on, it also offers **Create my story** (section 8).
+There are two plans, **Free Hugs** (free) and **Family Hugs** (paid):
+
+| | Free Hugs | Family Hugs |
+|---|---|---|
+| Library stories | Those marked free | All |
+| AI stories (Create my story), written and narrated | 1 a month | 10 a month |
+| Family voices | 1 in total | 2 |
+| Stories converted to a family voice | 1 in total | 7 a month |
+| Downloads, favourites and archive | No | Yes |
+
+"In total" means once for the account, not each month. What each plan includes is also shown on the plans screen
 before you buy. Free plans may be limited in stories and narrators. We may add, change or remove stories, narrators and
 features, including free content. We aim to keep paid content available for as long as you subscribe, but we do not
 promise that any particular story or narrator will always remain.
@@ -39,9 +49,9 @@ promise that any particular story or narrator will always remain.
 1. **Payment** is made through the Apple App Store or Google Play under their terms. **We never see your card details.**
 2. **Price and period** (monthly or yearly), any **free trial**, and the renewal date are shown before you buy, in your
    currency. Prices may change; we will give notice and the store will ask you to approve any increase where required.
-3. **Free trial:** New subscribers may be offered a **7-day free trial** on StoryHugs and FamilyHugs, monthly or yearly. The store
-   decides who qualifies and shows the offer before you confirm. During a FamilyHugs trial you can make **1 family voice and
-   1 story in that voice**; the monthly allowance starts when the plan starts. If you do not cancel at least
+3. **Free trial:** New subscribers may be offered a **7-day free trial** of Family Hugs, monthly or yearly. The store
+   decides who qualifies and shows the offer before you confirm. Family voices and
+   conversions may be limited during a trial; the app shows the limit, and the full allowance starts when the plan starts. If you do not cancel at least
    24 hours before the trial ends, the plan starts and you are charged. A trial can be used once per account/store
    account. Any unused part of a trial is forfeited when you buy a plan.
 4. **Auto-renewal:** subscriptions renew automatically at the end of each period at the then-current price unless you
@@ -53,7 +63,8 @@ promise that any particular story or narrator will always remain.
 7. **Deleting your TaleHUG account does not cancel your subscription.** Cancel it in your store account too.
 8. **Restore purchases** from the plans screen or Settings after reinstalling or changing phones.
 9. If a subscription lapses, paid features and stories lock again. Your family voices and the stories made in them are **not
-   deleted**, but playing them, new conversions and new downloads require an active eligible plan.
+   deleted**, but apart from what Free Hugs includes, playing them, new conversions and new downloads require an active
+   Family Hugs plan.
 
 ## 6. Content and licence
 
@@ -70,7 +81,7 @@ promise that any particular story or narrator will always remain.
 
 ## 7. Family Voice (AI voice cloning)
 
-Family Voice is optional and available only on eligible plans and where we have switched it on.
+Family Voice is optional. What you can make depends on your plan (section 4), and it is available where we have switched it on.
 Because it involves a person's voice and **third-party AI processing**, these extra terms apply. Read together with
 section 7 of the Privacy Policy.
 
@@ -102,7 +113,7 @@ By creating a family voice you promise that:
 - **You may withdraw consent at any time** by deleting the voice (Grown-up area → Family Voices). We then delete the
   recording, the voice model at the provider, and the photo, as described in the Privacy Policy. **Stories already
   converted stay in your family library** (including saved copies) until you delete them, and you can delete them at any
-  time. Deleting a story or voice does **not** give back that month's conversion allowance.
+  time. Deleting a story or voice does **not** give back the conversion used.
 - If the person whose voice it is asks us directly to remove it, we will delete the voice and may tell the account
   holder.
 - Deleting your account removes everything, including voices at the provider.
@@ -133,10 +144,9 @@ entertainment feature, not a legal, medical, or identity record**. We label AI v
 
 ### 7.7 Conversion allowance
 
-Each eligible plan has a **monthly conversion allowance** (for example **5 story conversions shared across
-your voices, no roll-over**). A Create my story story read in a family voice uses the same allowance. A **failed conversion does not use** an allowance. Restoring or replaying a story already
-converted is free. We may change allowances with notice, and may rate-limit to stop abuse and control cost. Your
-number of voices is limited to **2** per family.
+**Free Hugs** includes **1 family voice and 1 story conversion in total**. **Family Hugs** includes **2 family voices and 7
+story conversions a month**, shared across your voices, with no roll-over. A Create my story story read in a family voice uses the same allowance. A **failed conversion does not use** an allowance. Restoring or replaying a story already
+converted is free. We may change allowances with notice, and may rate-limit to stop abuse and control cost.
 
 ### 7.8 Suspension
 
@@ -161,8 +171,8 @@ with section 7A of the Privacy Policy.
    safety checks. As between you and us, we claim no ownership of the hero's name or choices you enter; you allow us and our
    providers to use them only to make, check, store and play your story.
 5. **Not unique.** Other families may receive similar stories, and AI-made work may not be protected by copyright.
-6. **Allowance.** There is a monthly limit, shown in the app (currently **10 stories and 10 readings by our standard voices**;
-   a family-voice reading uses the allowance in section 7.7 instead). A story you keep, replace or delete counts; one that
+6. **Allowance.** You can have **1 story a month** on Free Hugs or **10 a month** on Family Hugs written and narrated by our
+   standard voices. A family-voice reading uses the allowance in section 7.7 instead. A story you keep, replace or delete counts; one that
    fails does not. We may change the limits with notice.
 7. **Changes.** The feature relies on third-party AI models and hosts. We may change them, pause the feature or withdraw it.
 

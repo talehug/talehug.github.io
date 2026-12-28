@@ -57,13 +57,13 @@ Children's Code**, and the **GDPR** rules on children's data.
 | 3 | **Family record and account ID** (random IDs) | On sign-up | Link your account to your subscription, favourites, voices and settings | Contract |
 | 4 | **Subscription status** (plan, active/trial/expired, expiry date, store) | When subscriptions are on | Unlock paid stories and features | Contract |
 | 5 | **Purchase identifier** (your random account ID shared with RevenueCat) | When you open plans or buy | Let RevenueCat tell us which account has paid and restore purchases. It is not your email and not about a child | Contract; legitimate interests (preventing fraud) |
-| 6 | **Favourites** (list of story names you heart) | Paid plans | Show favourites first on every device | Contract |
+| 6 | **Favourites** (list of story names you heart) | Family Hugs plan | Show favourites first on every device | Contract |
 | 7 | **Narrator names and pictures you choose** | If you rename or add a picture | Personalise narrators for your family | Contract / consent for any photo |
 | 8 | **Family voice recording** (reference sample, recorded in the app or a voice note you add) | Only if you use Family Voice | Create the voice (section 7) | **Explicit consent** (Art. 9(2)(a) where voice is biometric); UAE PDPL and India DPDP consent |
 | 9 | **Voice model ("clone") held by our AI voice provider**, a code we assign (e.g. `tale-xxxxxxxx`), the language, the display name and photo you give it | Family Voice | Read stories in that voice | Explicit consent |
 | 10 | **Generated story audio** in your family voice, with word timings | When you convert a story | Play and download your family's stories | Contract / consent |
 | 11 | **Consent record** (the two confirmations you tick, the wording version, language, how the voice was added, device details and time; older voices may instead have consent spoken in the recording) | Family Voice | Prove consent and honour withdrawal | Legal obligation / legitimate interests |
-| 12 | **Usage counters** (conversions used this month) | Family Voice | Enforce the monthly allowance | Contract |
+| 12 | **Usage counters** (family voices, conversions and AI stories used) | Family Voice and Create my story | Enforce your plan's limits | Contract |
 | 13 | **Settings** (sleep timer, speed, highlight, lights-out, Wi-Fi only, etc.) | Always | Remember your choices. Stored on your phone; some may sync with your profile | Contract |
 | 14 | **Technical and security data** (IP address, device type, app version, request logs, error messages) | Always, automatically | Run, secure and rate-limit the service; prevent abuse | Legitimate interests |
 | 15 | **Crash reports** | Only if enabled in the build | Find and fix bugs. No user ID, email, screen content or tap history; emails, keys and link tokens are scrubbed before sending | Legitimate interests |
