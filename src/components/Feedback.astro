@@ -1,14 +1,14 @@
 ---
-import { feedback } from '../data/site';
+import { copy, feedback } from '../data/site';
 const devices = feedback.devices;
 const stars = [5, 4, 3, 2, 1]; // rendered reversed so CSS can fill stars left of the chosen one
 ---
 <section id="feedback" class="section">
   <div class="wrap">
     <div class="center">
-      <p class="eyebrow">Feedback</p>
-      <h2>Tell us how bedtime went</h2>
-      <p class="lead">Your ideas shape the next story. Tell us what you loved, what didn’t work, or a story you’d like to hear.</p>
+      <p class="eyebrow">{copy.feedback.eyebrow}</p>
+      <h2>{copy.feedback.title}</h2>
+      <p class="lead">{copy.feedback.lead}</p>
     </div>
 
     <form id="feedback-form" class="fb card" novalidate

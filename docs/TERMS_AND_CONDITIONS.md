@@ -1,11 +1,11 @@
 # TaleHUG Terms and Conditions
 
-**Effective date:** 28 December 2026 · **Version:** 1.1
+**Effective date:** 15 January 2027 · **Version:** 1.2
 
 ## 1. About these terms
 
-These terms are a contract between you and the **individual who runs TaleHUG as an independent hobby project**
-("**TaleHUG**", "**we**", "**us**"). Contact: talehug.stories@gmail.com.
+These terms are a contract between you and **Didhin Menon Malayattil**, an individual based in the United Arab
+Emirates who provides TaleHUG under the name **AlphaBinary** ("**TaleHUG**", "**we**", "**us**"). Contact: talehug.stories@gmail.com.
 They cover the TaleHUG mobile app, website and related services (the "**Service**"). Our **Privacy Policy** explains how we
 handle personal data, including voice recordings, AI-written stories and AI processing, and forms part of these terms. If you do not agree,
 do not use the Service.

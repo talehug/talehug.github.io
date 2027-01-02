@@ -1,15 +1,15 @@
 # TaleHUG Privacy Policy
 
-**Effective date:** 28 December 2026 · **Version:** 1.1
+**Effective date:** 15 January 2027 · **Version:** 1.2
 
 ## 1. Who we are
 
-TaleHUG ("**TaleHUG**", "**we**", "**us**") is a bedtime story app. It is an **independent hobby project run by one
-individual**, not a company. For privacy questions or requests, use the single contact address below:
+TaleHUG ("**TaleHUG**", "**we**", "**us**") is a bedtime story app from **AlphaBinary**. AlphaBinary is the name used
+by **Didhin Menon Malayattil**, an individual based in the United Arab Emirates, and is not a registered company. For privacy questions or requests, use the single contact address below:
 
 - **Contact:** talehug.stories@gmail.com
 
-The individual who runs TaleHUG is the **controller** (the person who decides how and why personal data is used) for the
+Didhin Menon Malayattil is the **controller** (the person who decides how and why personal data is used) for the
 data described below. No Data Protection Officer or EU/UK representative has been appointed.
 
 ## 2. Plain-language summary

@@ -6,7 +6,7 @@ import logo from '../assets/brand/talehug-logo.png';
 import Footer from '../components/Footer.astro';
 import grandma from '../assets/promo/cherished-stories-grandma.png';
 import together from '../assets/promo/bedtime-tales-together.png';
-import { site, steps, features, safety, plans, faqs } from '../data/site';
+import { site, steps, features, safety, plans, faqs, copy } from '../data/site';
 
 const bars = [30, 55, 80, 45, 100, 65, 90, 50, 75, 35, 60, 40, 85, 55, 30];
 const jsonLd = {
@@ -31,23 +31,23 @@ const faqLd = {
   <section class="hero section">
     <div class="wrap">
       <div>
-        <p class="eyebrow">A gentle voice for their sweetest dreams · ages 2 to 9</p>
-        <h1>Bedtime stories in the voice your child <em>loves most.</em></h1>
-        <p class="lead">A calm, ad-free story app. Your child picks a story, picks who reads it, and settles in, while gentle pictures and big words move along with the voice.</p>
+        <p class="eyebrow">{copy.hero.eyebrow}</p>
+        <h1>{copy.hero.title} <em>{copy.hero.titleEnd}</em></h1>
+        <p class="lead">{copy.hero.lead}</p>
         <div class="btn-row">
           {site.appStoreUrl ? <a class="btn" href={site.appStoreUrl}>App Store</a> : <span class="btn soon">App Store · coming soon</span>}
           {site.playStoreUrl ? <a class="btn" href={site.playStoreUrl}>Google Play</a> : <span class="btn soon">Google Play · coming soon</span>}
         </div>
-        <p class="badge-note">No ads. No tracking.</p>
+        <p class="badge-note">{copy.hero.note}</p>
       </div>
-      <Image src={logo} alt="Three generations of a family reading one storybook together, with the taleHUG logo" width={640} loading="eager" />
+      <Image src={logo} alt={copy.hero.alt} width={640} loading="eager" />
     </div>
   </section>
 
   <section id="how" class="section">
     <div class="wrap center">
-      <p class="eyebrow">How it works</p>
-      <h2>Three quiet steps to sleep</h2>
+      <p class="eyebrow">{copy.how.eyebrow}</p>
+      <h2>{copy.how.title}</h2>
       <div class="grid steps" style="text-align:left">
         {steps.map((s) => (
           <div class="card reveal"><div class="step-n">{s.n}</div><h3>{s.title}</h3><p>{s.text}</p></div>
@@ -58,12 +58,11 @@ const faqLd = {
 
   <section id="family" class="tint section">
     <div class="wrap family">
-      <Image class="promo reveal" src={together} alt="Grandparents, parents and children cuddled together under a patchwork quilt, listening to a glowing storybook" width={720} />
+      <Image class="promo reveal" src={together} alt={copy.family.alt} width={720} />
       <div class="reveal">
-        <p class="eyebrow">For every generation</p>
-        <h2>One story. Everyone together.</h2>
-        <p class="lead">Children listen, swipe pages and tap big buttons. Parents and grandparents set things up once: sign in, choose what the child can see, and manage downloads.</p>
-        <p class="lead">Because the best bedtime story is the one the whole family shares in, even when some of them are far away.</p>
+        <p class="eyebrow">{copy.family.eyebrow}</p>
+        <h2>{copy.family.title}</h2>
+        {copy.family.text.map((t) => <p class="lead">{t}</p>)}
       </div>
     </div>
   </section>
@@ -71,28 +70,24 @@ const faqLd = {
   <section id="voice" class="voice section">
     <div class="wrap">
       <div class="reveal">
-        <p class="eyebrow">The family voice</p>
-        <h2>Grandma is far away. Tonight’s story still sounds like her.</h2>
-        <p class="lead">The warmth of a familiar voice, in every tale.</p>
-        <ol>
-          <li><span>Record a short passage in the app, or upload a voice note, such as one from a grandparent far away.</span></li>
-          <li><span>Confirm that the voice is your own, or that the person has said yes.</span></li>
-          <li><span>Choose <strong>Make stories in your voice</strong>. The story is read in that voice, saved, and played like any other narrator.</span></li>
-        </ol>
-        <p class="note">Free Hugs includes 1 family voice and 1 story in it. Family Hugs includes 2 voices and 7 stories a month. In English, Hindi, Tamil or Malayalam. You can delete a voice at any time; stories already made in it stay until you delete them.</p>
+        <p class="eyebrow">{copy.voice.eyebrow}</p>
+        <h2>{copy.voice.title}</h2>
+        <p class="lead">{copy.voice.lead}</p>
+        <ol>{copy.voice.steps.map((t) => <li><span set:html={t} /></li>)}</ol>
+        <p class="note">{copy.voice.note}</p>
       </div>
       <div class="reveal">
-        <Image class="promo" src={grandma} alt="A grandmother reading a glowing storybook to two laughing children, with the taleHUG app playing on a phone beside them" width={640} />
-        <div class="quote">“Once upon a time, in a little house at the edge of the forest…”<small>Read tonight by a voice they know.</small></div>
+        <Image class="promo" src={grandma} alt={copy.voice.alt} width={640} />
+        <div class="quote">{copy.voice.quote}<small>{copy.voice.quoteBy}</small></div>
       </div>
     </div>
   </section>
 
   <section id="features" class="section">
     <div class="wrap center">
-      <p class="eyebrow">Features</p>
-      <h2>Tiny listeners. Wonderful worlds.</h2>
-      <p class="lead">Deep calm colours, soft rounded shapes, slow gentle motion. Nothing flashing, no sudden loud sounds.</p>
+      <p class="eyebrow">{copy.features.eyebrow}</p>
+      <h2>{copy.features.title}</h2>
+      <p class="lead">{copy.features.lead}</p>
       <div class="grid features" style="text-align:left">
         {features.map((f) => <div class="card reveal"><h3>{f.title}</h3><p>{f.text}</p></div>)}
       </div>
@@ -101,9 +96,9 @@ const faqLd = {
 
   <section id="safe" class="tint section">
     <div class="wrap center">
-      <p class="eyebrow">Safe for children</p>
-      <h2>You stay in control</h2>
-      <p class="lead">Children only see covers, faces and big buttons. Everything else sits behind a parent gate.</p>
+      <p class="eyebrow">{copy.safe.eyebrow}</p>
+      <h2>{copy.safe.title}</h2>
+      <p class="lead">{copy.safe.lead}</p>
       <div class="grid features" style="text-align:left">
         {safety.map((f) => <div class="card reveal"><h3>{f.title}</h3><p>{f.text}</p></div>)}
       </div>
@@ -112,9 +107,9 @@ const faqLd = {
 
   <section id="plans" class="section">
     <div class="wrap center">
-      <p class="eyebrow">Plans</p>
-      <h2>Make bedtime their favourite storytime.</h2>
-      <p class="lead">Start free, grow when you’re ready.</p>
+      <p class="eyebrow">{copy.plans.eyebrow}</p>
+      <h2>{copy.plans.title}</h2>
+      <p class="lead">{copy.plans.lead}</p>
       {!site.plansConfirmed && <p class="lead">Final pricing will be shown at launch.</p>}
       <div class="grid plans" style="text-align:left">
         {plans.map((p) => (
@@ -133,7 +128,7 @@ const faqLd = {
                     {p.prices.map((c) => <tr><th scope="row">{c.currency}</th><td>{c.monthly}</td><td>{c.yearly}</td></tr>)}
                   </tbody>
                 </table>
-                <p class="note">The store shows the final price in your currency before you buy.</p>
+                <p class="note">{copy.plans.priceNote}</p>
               </>
             )}
           </div>
@@ -146,7 +141,7 @@ const faqLd = {
 
   <section id="faq" class="tint section">
     <div class="wrap">
-      <div class="center"><p class="eyebrow">FAQ</p><h2>Questions grown-ups ask</h2></div>
+      <div class="center"><p class="eyebrow">{copy.faq.eyebrow}</p><h2>{copy.faq.title}</h2></div>
       <div class="faq">
         {faqs.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
       </div>

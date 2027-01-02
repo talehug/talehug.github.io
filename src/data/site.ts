@@ -103,3 +103,46 @@ export const feedback = {
   // Must match the dropdown options in the Google Form exactly.
   devices: ['iPhone', 'iPad', 'Android phone', 'Android tablet', 'Other'],
 };
+
+// Page wording, shared by alphabinary.org/labs/talehug/ and the standalone TaleHUG site.
+export const copy = {
+  hero: {
+    eyebrow: 'A gentle voice for their sweetest dreams · ages 2 to 9',
+    title: 'Bedtime stories in the voice your child',
+    titleEnd: 'loves most.',
+    lead: 'A calm, ad-free story app. Your child picks a story, picks who reads it, and settles in, while gentle pictures and big words move along with the voice.',
+    note: 'No ads. No tracking.',
+    alt: 'Three generations of a family reading one storybook together, with the taleHUG logo',
+  },
+  how: { eyebrow: 'How it works', title: 'Three quiet steps to sleep' },
+  family: {
+    eyebrow: 'For every generation',
+    title: 'One story. Everyone together.',
+    text: [
+      'Children listen, swipe pages and tap big buttons. Parents and grandparents set things up once: sign in, choose what the child can see, and manage downloads.',
+      'Because the best bedtime story is the one the whole family shares in, even when some of them are far away.',
+    ],
+    alt: 'Grandparents, parents and children cuddled together under a patchwork quilt, listening to a glowing storybook',
+  },
+  voice: {
+    eyebrow: 'The family voice',
+    title: 'Grandma is far away. Tonight’s story still sounds like her.',
+    lead: 'The warmth of a familiar voice, in every tale.',
+    // Simple HTML is allowed in these steps.
+    steps: [
+      'Record a short passage in the app, or upload a voice note, such as one from a grandparent far away.',
+      'Confirm that the voice is your own, or that the person has said yes.',
+      'Choose <strong>Make stories in your voice</strong>. The story is read in that voice, saved, and played like any other narrator.',
+    ],
+    note: 'Free Hugs includes 1 family voice and 1 story in it. Family Hugs includes 2 voices and 7 stories a month. In English, Hindi, Tamil or Malayalam. You can delete a voice at any time; stories already made in it stay until you delete them.',
+    quote: '“Once upon a time, in a little house at the edge of the forest…”',
+    quoteBy: 'Read tonight by a voice they know.',
+    alt: 'A grandmother reading a glowing storybook to two laughing children, with the taleHUG app playing on a phone beside them',
+  },
+  features: { eyebrow: 'Features', title: 'Tiny listeners. Wonderful worlds.', lead: 'Deep calm colours, soft rounded shapes, slow gentle motion. Nothing flashing, no sudden loud sounds.' },
+  safe: { eyebrow: 'Safe for children', title: 'You stay in control', lead: 'Children only see covers, faces and big buttons. Everything else sits behind a parent gate.' },
+  plans: { eyebrow: 'Plans', title: 'Make bedtime their favourite storytime.', lead: 'Start free, grow when you’re ready.', priceNote: 'The store shows the final price in your currency before you buy.' },
+  feedback: { eyebrow: 'Feedback', title: 'Tell us how bedtime went', lead: 'Your ideas shape the next story. Tell us what you loved, what didn’t work, or a story you’d like to hear.' },
+  faq: { eyebrow: 'FAQ', title: 'Questions grown-ups ask' },
+  footer: 'Every tale deserves a warm embrace.',
+};
